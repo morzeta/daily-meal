@@ -1,6 +1,8 @@
 
 # Daily Meal Planner
 
+Interview task @layerfinance: https://github.com/layerfinance/meal-planner-hiring
+
 A Payload CMS application for managing meal orders in an elderly care home. This system digitizes the paper-based meal ordering workflow, allowing caregivers to capture meal preferences and kitchen staff to view aggregated ingredient needs.
 
 ## Features
